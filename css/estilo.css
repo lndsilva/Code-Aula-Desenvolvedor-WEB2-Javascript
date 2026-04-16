@@ -1,0 +1,60 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.titulo {
+    font-family: Arial, Helvetica, sans-serif;
+    color: brown;
+    margin: 10px;
+    padding: 5px;
+}
+
+.imgLogo {
+    width: 8%;
+    height: 8%;
+}
+
+#paragrafo {
+    color: blueviolet;
+    border: solid 1px #067459;
+}
+
+#param {
+    color: red;
+}
+
+/*cabeçalho*/
+.cabecalho {
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+    background-color: #067459;
+}
+
+.menu {
+    margin-right: 50px;
+    display: inline-block;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 24px;
+}
+
+.menu li {
+    display: inline;
+    padding: 20px;
+}
+
+.menu li a {
+    color: white;
+    text-decoration: none;
+}
+
+.menu li a:hover {
+    background-color: #18cc9f;
+    padding: 10px;
+    border-radius: 5px;
+}
